@@ -14,5 +14,4 @@ public class Ticket {
     private String destination;
     private String dateOfTravel;
     private Train train;
-
 }
